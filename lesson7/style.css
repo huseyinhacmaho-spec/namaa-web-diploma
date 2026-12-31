@@ -4,7 +4,89 @@ selector {
   property: value;
   property: value;
   property: value;--> decleration
-}
+} --> RULE
 */
+*{  
+  margin: 20px;
+  margin-top: 0px;
+  padding: 5px;
+  border: 1px  solid rgb(211, 160, 97);
 
-h1
+}
+h1 {
+  color: rgb(17, 1, 255);
+}
+p {
+  color: rgb(247, 4, 4);
+  font-weight: bold;
+  font-style: italic;
+}
+#hero {
+  background-color: rgb(130, 216, 245);
+  padding: 50px;
+}
+h2 {
+  color: rgb(17, 1, 255);
+  font-size: xx-large;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+}
+#my_colleagues {
+  background-color: rgb(107, 221, 76);
+  padding: 50px;
+}
+h3 {
+  text-align: center; 
+  color: rgb(106, 16, 223);
+  font-size: xx-large;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+}
+.female {
+  color: rgb(227, 34, 170);
+    font-size: small;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: bold;
+    font-style: italic;
+    text-align: center;
+}
+.male {
+  color: rgb(41, 0, 248);
+  font-size: small;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  text-align: center;
+}
+h1, h2, h3, h4, h5, h6 { /* group css */
+  color: darkgreen;
+  text-align: center;
+}
+nav a {
+  color: rgb(96, 11, 65);
+  text-decoration: none;
+}
+ul > li {
+  margin-top: 10px;
+  list-style: 12px solid;
+  text-align: center;
+}
+
+h2 + p {
+  color:  rgb(108, 41, 41);
+  font-size: large;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  text-align: center;
+}
+p.jjj {
+  color: rgb(218, 118, 118);
+  font-size: large;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-weight: bold;
+  font-style: italic;
+  text-align: center;
+}
